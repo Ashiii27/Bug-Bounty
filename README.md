@@ -516,6 +516,20 @@ Search these names on Twitter/X, blogs, GitHub, YouTube, or Medium:
 - ProjectDiscovery Newsletter — https://projectdiscovery.io/
 
 ---
+### Daily Reading Habit (Do This Every Day)
+
+Read at least 1–2 real writeups daily. These researchers produce the highest-signal content:
+
+- **Orange Tsai** — https://blog.orange.tw/ — SSRF, RCE, parser logic bugs, critical chains
+- **Sam Curry** — https://samcurry.net/blog — account takeover chains, real targets like Tesla/Apple
+- **James Kettle** — https://skeletonscribe.net/ — HTTP request smuggling, cache poisoning, research-grade bugs
+- **Frans Rosén** — https://labs.detectify.com/author/fransrosen/ — OAuth, CORS, modern web bugs
+- **Brett Buerhaus** — https://buer.haus/ — chained bugs, real program writeups
+- **Shubham Shah** — https://mhmdiaa.blogspot.com/ — recon-heavy, automation-driven findings
+- **Assetnote Research** — https://www.assetnote.io/resources/research — enterprise attack surface research
+- **PortSwigger Research Blog** — https://portswigger.net/research — where request smuggling, cache poisoning etc. originate
+
+> Tip: don't just read — for every writeup, ask yourself "would I have found this?" and "how do I add this to my checklist?"
 
 ## Tools by Workflow
 
