@@ -1,697 +1,896 @@
-🐛 The Ultimate Bug Bounty Hunter's Resource Guide
-Awesome
-PRs Welcome
-License: MIT
+# 🐞 Bug Bounty Hunter Resource Hub
 
-A comprehensive, curated collection of the best resources to become a successful Bug Bounty Hunter — from absolute beginner to elite hunter.
+> A curated, practical roadmap and resource list for becoming a responsible bug bounty hunter.
+>
+> **Last curated:** 2026-06-21  
+> **Rule #0:** Only test systems where you have explicit permission. Always read program scope, rules of engagement, rate limits, and disclosure policies before touching a target.
 
-📑 Table of Contents
-🗺️ Roadmap & Where to Start
-📚 Books
-🎓 Courses & Training Platforms
-🎥 YouTube Channels & Playlists
-📝 Blogs & Write-ups
-🔧 Tools & Frameworks
-📂 GitHub Repositories
-🏴 Practice Labs & CTFs
-🎙️ Podcasts
-💬 Communities & Forums
-🏢 Bug Bounty Platforms
-📋 Cheat Sheets & Methodologies
-🔴 Live Hacking & Recorded Sessions
-🧠 Vulnerability-Specific Resources
-💰 Disclosed Reports (Learn from Real Findings)
-🗞️ Newsletters & Staying Updated
-🧰 Recon & Automation Workflows
-📱 Mobile Bug Bounty Resources
-☁️ API & Cloud Security
-💡 Tips from Top Hunters
-🗺️ Roadmap & Where to Start
-Resource	Description
-The Bug Hunter's Methodology - Jason Haddix	The gold-standard methodology talk, updated annually
-nahamsec's Resources for Beginner Bug Bounty Hunters	Curated list specifically for beginners
-Bug Bounty Roadmap by @1ndianl33t	Visual roadmaps for different bug bounty paths
-How to Get Started with Bug Bounties - HackerOne	Official guide from HackerOne
-zseano's Methodology	Full end-to-end methodology
-OWASP Testing Guide	The comprehensive web security testing standard
-📌 Recommended Learning Path (Beginner → Advanced)
-text
+---
 
-1. Learn Networking Basics (TCP/IP, DNS, HTTP/HTTPS)
-2. Learn Web Technologies (HTML, CSS, JavaScript, APIs)
-3. Learn Linux Fundamentals
-4. Study OWASP Top 10
-5. Practice on Labs (PortSwigger Academy, TryHackMe, HackTheBox)
-6. Learn Recon Methodology
-7. Study Real Bug Bounty Reports
-8. Start Hunting on VDPs (Vulnerability Disclosure Programs)
-9. Move to Paid Bug Bounty Programs
-10. Specialize (Mobile, API, Cloud, Smart Contracts, etc.)
-📚 Books
-Essential Reading
-Book	Author	Focus Area
-The Web Application Hacker's Handbook (2nd Ed)	Dafydd Stuttard & Marcus Pinto	Web App Security (the Bible)
-Real-World Bug Hunting	Peter Yaworski	Bug Bounty (beginner-friendly)
-Bug Bounty Bootcamp	Vickie Li	Complete Bug Bounty Guide
-Hacking APIs	Corey Ball	API Security Testing
-OWASP Testing Guide v4	OWASP	Comprehensive Web Testing
-Advanced Reading
-Book	Author	Focus Area
-The Tangled Web	Michal Zalewski	Browser Security
-Black Hat Go	Tom Steele et al.	Tool Development in Go
-Penetration Testing	Georgia Weidman	Pen Testing Fundamentals
-Black Hat Python (2nd Ed)	Justin Seitz	Python for Security
-Web Security for Developers	Malcolm McDonald	Developer-focused security
-iOS Application Security	David Thiel	iOS Security
-The Mobile Application Hacker's Handbook	Dominic Chell et al.	Mobile App Security
-Advanced Penetration Testing	Wil Allsopp	Advanced Techniques
-Free Books / PDFs
-Resource	Description
-OWASP Web Security Testing Guide	Free, comprehensive web testing guide
-HackTricks	Free online book covering everything
-Portswigger Web Security Academy	Free interactive learning platform
-🎓 Courses & Training Platforms
-Free Courses & Platforms
-Course/Platform	Description	Level
-PortSwigger Web Security Academy	Best free web security training. Period.	Beginner → Advanced
-TryHackMe	Guided, gamified learning paths	Beginner → Intermediate
-Hacker101 (HackerOne)	Free video lessons + CTF challenges	Beginner → Intermediate
-BugCrowd University	Free courses on various vuln types	Beginner → Intermediate
-PentesterLab (Free Tier)	Hands-on web security exercises	Beginner → Advanced
-SANS Cyber Aces	Free courses on fundamentals	Beginner
-Cybrary	Free cybersecurity courses	Beginner → Intermediate
-OverTheWire Wargames	Command-line and security challenges	Beginner → Advanced
-Paid Courses & Platforms
-Course/Platform	Description	Level	Price Range
-PentesterLab Pro	Best hands-on web security exercises	All Levels	~$20/month
-Hack The Box Academy	Structured learning with hands-on labs	Beginner → Advanced	Free tier + paid
-TCM Security Academy (Heath Adams)	Practical ethical hacking courses	Beginner → Intermediate	~$30/course
-INE (eLearnSecurity)	Professional-grade training (eWPT, eWPTX)	Intermediate → Advanced	Subscription
-Offensive Security (OSCP/OSWE)	Industry-recognized certifications	Advanced	Premium
-APIsec University	API security courses	Intermediate	Free + Paid
-Kontra Application Security	Interactive application security training	Intermediate	Paid
-We Hack Purple	Application security courses	Beginner → Intermediate	Paid
-Nahamsec's Udemy Course	Intro to Bug Bounty	Beginner	~$15-20
-zseano's BugBountyHunter.com	Methodology + practice platform	Beginner → Intermediate	Paid
-Certification Paths (Relevant to Bug Bounty)
-Certification	Provider	Focus
-eWPT / eWPTX	INE/eLearnSecurity	Web App Pen Testing
-OSCP	Offensive Security	Penetration Testing
-OSWE	Offensive Security	Web App Exploitation
-BSCP	PortSwigger	Burp Suite Certified Practitioner
-CBBH	Hack The Box	Certified Bug Bounty Hunter
-🎥 YouTube Channels & Playlists
-Must-Subscribe Channels
-Channel	Focus	Best For
-NahamSec	Bug Bounty, Recon, Live Hacking	Beginners & Intermediate
-STÖK	Bug Bounty Lifestyle, Tips, Collabs	Motivation & Methodology
-InsiderPhD	Bug Bounty for Beginners	Absolute Beginners
-LiveOverflow	Deep Technical Hacking Concepts	Intermediate → Advanced
-John Hammond	CTFs, Malware, Web Security	All Levels
-IppSec	HackTheBox Walkthroughs	Intermediate → Advanced
-PwnFunction	Animated Vulnerability Explanations	Beginners
-The Cyber Mentor (TCM)	Ethical Hacking, Web, Network	Beginners
-Farah Hawa	Bug Bounty, Web Security	Beginners → Intermediate
-Rana Khalil	PortSwigger Lab Walkthroughs	Beginners → Intermediate
-HackerSploit	Pen Testing, Bug Bounty	Beginners
-CryptoCat	CTF, Web Security	Intermediate
-Reconless	Bug Bounty Recon & Methodology	Intermediate
-Codingo	Bug Bounty Tools & Methodology	Intermediate
-Hacking Simplified	Indian Bug Bounty Content	Beginners
-Hacksplained (by zseano)	Bug Bounty Methodology	All Levels
-Katie Paxton-Fear	API Hacking, Bug Bounty	Beginners
-Sam (Coffee Junkies)	Bug Bounty Automation	Intermediate
-Critical Thinking - Bug Bounty	Podcast/Interviews with Hunters	All Levels
-Essential Playlists
-Playlist	Creator	Description
-Bug Bounty Hunting - Full Course for Beginners	Nahamsec/FreeCodeCamp	Comprehensive beginner course
-PortSwigger Web Security Academy - All Labs	Rana Khalil	Complete lab walkthroughs
-Web Application Ethical Hacking	freeCodeCamp	Full course
-Beginner Bug Bounty Hunting Series	InsiderPhD	Step-by-step for beginners
-Bug Bounty Tips	STÖK	Tips and tricks compilation
-Burp Suite Tutorial for Beginners	The Cyber Mentor	Full Burp Suite walkthrough
-API Hacking Course	APIsec University	Complete API hacking course
-Conference Talks (Must Watch)
-Talk	Speaker	Event
-The Bug Hunter's Methodology v4	Jason Haddix	NahamCon
-How to Shot Web	Jason Haddix	DEF CON
-HTTP Desync Attacks	James Kettle	DEF CON
-Server-Side Prototype Pollution	Gareth Heyes	PortSwigger
-Hunting for Bugs in GraphQL APIs	Katie Paxton-Fear	NahamCon
-📝 Blogs & Write-ups
-Individual Blogs (Top Researchers)
-Blog	Author	Known For
-PortSwigger Research	James Kettle & Team	Cutting-edge web research
-Assetnote Blog	Shubham Shah	Advanced recon & exploitation
-Sam Curry's Blog	Sam Curry	Mega bug findings (Apple, Tesla, etc.)
-Philippe Harewood	Philippe Harewood	Facebook bug bounty
-Youssef Sammouda	Youssef Sammouda	Facebook/Meta bugs
-Alex Chapman	Alex Chapman	GitHub/GitLab bugs
-Corben Leo	Corben Leo	Various high-impact bugs
-EdOverflow	EdOverflow	Responsible disclosure
-Orange Tsai	Orange Tsai	Server-side bugs, RCE
-Patrik Hudak	Patrik Hudak	Subdomain takeovers
-spaceraccoon	Eugene Lim	Unique bug classes
-honoki	Pieter Hiele	Various web vulns
-Renwa's Blog	Renwa	Detailed write-ups
-Intigriti Blog	Intigriti	Monthly challenges & write-ups
-ProjectDiscovery Blog	ProjectDiscovery	Tools & techniques
-Arvind's Blog	Arne Swinnen	OAuth, SSO bugs
-Write-up Aggregators
-Resource	Description
-Pentester Land	Curated list of bug bounty write-ups
-HackerOne Hacktivity	Public disclosed reports
-InfoSec Write-ups (Medium)	Community-contributed write-ups
-Bug Bounty Write-ups Collection	GitHub collection
-Google VRP Write-ups	Google's bug hunter community
-🔧 Tools & Frameworks
-🔍 Reconnaissance
-Tool	Description	Link
-Subfinder	Passive subdomain discovery	GitHub
-Amass	Attack surface mapping (OWASP)	GitHub
-httpx	Fast HTTP toolkit	GitHub
-Nuclei	Vulnerability scanner with templates	GitHub
-dnsx	Fast DNS toolkit	GitHub
-katana	Web crawler (ProjectDiscovery)	GitHub
-GAU (GetAllURLs)	Fetch known URLs from sources	GitHub
-Waybackurls	Fetch URLs from Wayback Machine	GitHub
-Shodan	Internet-connected device search	Website
-Censys	Internet asset discovery	Website
-assetfinder	Find domains and subdomains	GitHub
-hakrawler	Web crawler for gathering URLs	GitHub
-ffuf	Fast web fuzzer	GitHub
-Feroxbuster	Fast content discovery tool (Rust)	GitHub
-Gobuster	Directory/DNS/VHost brute-forcing	GitHub
-naabu	Fast port scanner	GitHub
-masscan	Mass IP port scanner	GitHub
-🕷️ Web Proxies & Testing
-Tool	Description	Link
-Burp Suite	#1 Web security testing tool	Website
-Caido	Modern, lightweight web proxy	Website
-OWASP ZAP	Free & open-source web proxy	Website
-mitmproxy	Interactive HTTPS proxy	Website
-🎯 Exploitation & Scanning
-Tool	Description	Link
-SQLMap	Automated SQL injection	GitHub
-XSSHunter	Blind XSS detection	Website
-Dalfox	XSS scanner and parameter analysis	GitHub
-SSRFmap	SSRF exploitation framework	GitHub
-tplmap	Server-side template injection	GitHub
-Commix	OS command injection exploitation	GitHub
-CRLFuzz	CRLF injection scanner	GitHub
-Corsy	CORS misconfiguration scanner	GitHub
-jwt_tool	JWT testing toolkit	GitHub
-🔑 Secret & Credential Discovery
-Tool	Description	Link
-TruffleHog	Find secrets in git repos	GitHub
-GitLeaks	Git secret scanner	GitHub
-SecretFinder	Finds secrets in JavaScript files	GitHub
-LinkFinder	Finds endpoints in JS files	GitHub;avado/LinkFinder)
-🔄 Wordlists
-Wordlist	Description	Link
-SecLists	The ultimate wordlist collection	GitHub
-Assetnote Wordlists	Curated wordlists for recon	Website
-FuzzDB	Attack patterns and discovery	GitHub
-commonspeak2	Content discovery wordlists	GitHub
-OneListForAll	Comprehensive dir bruteforce list	GitHub
-📂 GitHub Repositories
-Comprehensive Collections
-Repository	Description	Stars
-Awesome Bug Bounty	Comprehensive resource list	⭐ 4k+
-AllAboutBugBounty	Tips for every vulnerability type	⭐ 5k+
-HowToHunt	Tutorials for each vuln type	⭐ 6k+
-Awesome Hacking	Curated hacking resources	⭐ 75k+
-PayloadsAllTheThings	Payloads for every vuln	⭐ 58k+
-HackTricks	Tricks and techniques book	⭐ 45k+
-Bug Bounty Reference	Categorized write-ups	⭐ 3.7k+
-Nahamsec Resources	Beginner resources	⭐ 10k+
-Awesome Bugbounty Writeups	Categorized writeups	⭐ 4.5k+
-Web Security Academy Notes	BSCP exam study guide	⭐ 1.5k+
-Methodology & Checklists
-Repository	Description
-Bug Bounty Checklist	Complete testing checklist
-Web Hacking 101	Web hacking cheatsheet
-OWASP Cheat Sheets	Security cheat sheets
-API Security Checklist	API testing checklist
-GraphQL Security	GraphQL threat matrix
-Tool Collections & Automation
-Repository	Description
-reconftw	Automated recon framework
-axiom	Dynamic infra for distributed scanning
-BBTools	Bug bounty tools list
-Interlace	Organize & parallelize commands
-LazyRecon	Automated recon script
-Osmedeus	Automated recon workflow engine
-BugBountyScanner	Automated scanner setup
-Nuclei Templates
-Repository	Description
-nuclei-templates	Official templates
-Community Templates	Community-contributed
-Nuclei-Templates-Collection	Additional templates
-🏴 Practice Labs & CTFs
-Free Labs
-Platform	Description	Best For
-PortSwigger Web Security Academy	250+ interactive labs	Web vulns (THE BEST)
-TryHackMe	Guided rooms & learning paths	Beginners
-Hacker101 CTF	HackerOne's CTF (earn invites!)	Bug bounty practice
-OWASP WebGoat	Deliberately insecure app	Web security basics
-DVWA	Damn Vulnerable Web App	Basic web vulns
-bWAPP	Buggy Web Application	100+ vulnerabilities
-Juice Shop	OWASP's vulnerable app	Modern web vulns
-XSS Game (Google)	XSS challenges	XSS practice
-alert(1) to win	XSS challenges	Advanced XSS
-Damn Vulnerable GraphQL	GraphQL security testing	GraphQL attacks
-crAPI	Completely Ridiculous API	API security
-Paid Labs
-Platform	Description	Price
-Hack The Box	Machines & Challenges	Free + VIP ($14/mo)
-PentesterLab Pro	Progressive exercises	~$20/month
-Root Me	400+ challenges	Free + Premium
-VulnHub	Downloadable VMs	Free
-AttackDefense	Browser-based labs	Free + Premium
-🎙️ Podcasts
-Podcast	Host(s)	Focus
-Critical Thinking - Bug Bounty	Justin Gardner & Joel Margolis	Bug bounty interviews & tips
-Darknet Diaries	Jack Rhysider	True hacking stories
-The Bug Bounty Podcast	Fisher	Bug bounty experiences
-Hacking Humans	CyberWire	Social engineering
-Security Now	Steve Gibson	Security news & deep dives
-Risky Business	Patrick Gray	InfoSec news
-Smashing Security	Graham Cluley & Carole Theriault	Cybersecurity news
-Day[0]	Various	Vulnerability research
-Bounty Podcast	Bug bounty focused	Interviews with hunters
-💬 Communities & Forums
-Discord Servers
-Server	Description
-Nahamsec's Discord	One of the largest BB communities
-Bug Bounty Forum	Active community
-HackerOne Discord	Official HackerOne community
-Hack The Box Discord	HTB community
-TryHackMe Discord	THM community
-ProjectDiscovery	Tool developers community
-STÖK's Discord	STÖK's community
-The Cyber Mentor Discord	TCM community
-Forums & Social
-Platform	Description
-r/bugbounty	Reddit bug bounty community
-r/netsec	Network security subreddit
-Twitter/X #BugBounty	Follow bug bounty hunters on X
-Bug Bounty Forum	Dedicated forum
-HackerOne Community	Official H1 forum
-Hacking Articles	Tutorials and articles
-Twitter/X Accounts to Follow
-text
+## Table of Contents
 
-@NahamSec, @staborttack, @InsiderPhD, @jhaddix, @LiveOverflow, 
-@samwcyo, @taborttack, @0xPatrik, @haaborttack, @Hacker0x01, 
-@Bugcrowd, @inaborttack, @albinowax, @SecurityMB, @YSarnevsky, 
-@honoki, @preaborttack, @ngaborttack, @coraborttack, @EdOverflow, 
-@pdiscoveryio, @tomnomnom, @hakluke, @faborttack, @zseano
-🏢 Bug Bounty Platforms
-Major Platforms
-Platform	Description	Type
-HackerOne	Largest bug bounty platform	Public & Private Programs
-Bugcrowd	Second largest platform	Public & Private Programs
-Intigriti	European-based platform	Public & Private Programs
-YesWeHack	European platform	Public & Private Programs
-Synack (Red Team)	Invite-only, curated	Private (Vetted Researchers)
-Immunefi	Web3/Blockchain bounties	Crypto & DeFi
-HackenProof	Crypto-focused platform	Blockchain Projects
-Additional Platforms & Programs
-Platform	Description
-Google VRP	Google's vulnerability rewards
-Microsoft MSRC	Microsoft's bounty programs
-Apple Security Bounty	Apple's bounty program
-GitHub Security Bug Bounty	GitHub's bounty program
-Meta Bug Bounty	Facebook/Meta bounty
-Open Bug Bounty	Responsible disclosure platform
-Federacy	Startup bug bounties
-📋 Cheat Sheets & Methodologies
-Cheat Sheets
-Resource	Description
-PayloadsAllTheThings	Every payload you'll ever need
-HackTricks	Complete hacking tricks book
-OWASP Cheat Sheets	Security cheat sheet series
-XSS Cheat Sheet (PortSwigger)	The definitive XSS cheat sheet
-SQL Injection Cheat Sheet	SQL injection reference
-Reverse Shell Cheat Sheet	Reverse shell one-liners
-Pentest Book	Comprehensive pentest reference
-Methodologies
-Resource	Description
-Bug Hunter's Methodology	Jason Haddix's methodology
-zseano's Methodology	Full BB methodology
-OWASP Testing Guide	The standard testing methodology
-PTES (Penetration Testing Execution Standard)	Penetration testing framework
-🔴 Live Hacking & Recorded Sessions
-Live Hacking Events
-Event	Description	Where to Watch
-NahamCon	Annual hacking conference	YouTube
-HackerOne Live Hacking Events	H1 organized events	YouTube/Twitch
-Bugcrowd LevelUp	Annual conference	YouTube
-Intigriti 1337UP	Annual CTF event	YouTube
-DEF CON Bug Bounty Village	DEF CON village	YouTube
-Recorded Live Hacking Sessions
-Video	Hunter	Description
-Hacking on HackerOne Programs (Compilation)	Various	Multiple sessions
-NahamSec Live Recon	NahamSec	Live recon sessions
-Real-Time Bug Bounty Hunting	Various	Full hunt recordings
-STÖK Live Bug Bounty	STÖK	Collaborative hunting
-🧠 Vulnerability-Specific Resources
-Cross-Site Scripting (XSS)
-Resource	Type
-PortSwigger XSS Labs	Labs
-XSS Cheat Sheet (PortSwigger)	Cheat Sheet
-Brute XSS	Blog
-XSS Payloads	Payloads
-PwnFunction XSS Explained	Video
-SQL Injection (SQLi)
-Resource	Type
-PortSwigger SQLi Labs	Labs
-SQLi Cheat Sheet	Cheat Sheet
-SQLMap Usage	Tool Docs
-Server-Side Request Forgery (SSRF)
-Resource	Type
-PortSwigger SSRF Labs	Labs
-SSRF Bible	Guide
-PayloadsAllTheThings - SSRF	Payloads
-A New Era of SSRF (Orange Tsai)	Blog
-Insecure Direct Object References (IDOR)
-Resource	Type
-PortSwigger Access Control Labs	Labs
-IDOR Tips & Bypasses	Guide
-Hunting IDORs	Blog
-Server-Side Template Injection (SSTI)
-Resource	Type
-PortSwigger SSTI Labs	Labs
-PayloadsAllTheThings - SSTI	Payloads
-James Kettle - SSTI Research	Research
-Authentication & OAuth
-Resource	Type
-PortSwigger Auth Labs	Labs
-PortSwigger OAuth Labs	Labs
-OAuth Security Guide	Guide
-Race Conditions
-Resource	Type
-PortSwigger Race Condition Labs	Labs
-James Kettle - Smashing State Machine	Research
-HTTP Request Smuggling
-Resource	Type
-PortSwigger Smuggling Labs	Labs
-James Kettle - HTTP Desync	Research
-Prototype Pollution
-Resource	Type
-PortSwigger Prototype Pollution	Labs
-Prototype Pollution Research	Research
-Business Logic Vulnerabilities
-Resource	Type
-PortSwigger Business Logic Labs	Labs
-HowToHunt - Business Logic	Guide
-💰 Disclosed Reports (Learn from Real Findings)
-Must-Read Reports
-Report	Platform	Bounty	Vuln Type
-Shopify - Admin Takeover	HackerOne	$15,250	Auth Bypass
-GitLab - RCE via IPv6	HackerOne	$33,510	RCE
-Uber - SQL Injection	HackerOne	$10,000	SQLi
-Slack - SSRF	HackerOne	$3,500	SSRF
-Twitter - IDOR	HackerOne	$5,040	IDOR
-Yahoo - RCE	HackerOne	$10,000	RCE
-Airbnb - IDOR	HackerOne	$7,500	IDOR
-Where to Find More Reports
-Resource	Link
-HackerOne Hacktivity	hackerone.com/hacktivity
-Bugcrowd Hall of Fame	bugcrowd.com/leaderboard
-Intigriti Writeups	blog.intigriti.com
-Pentester Land	pentester.land/writeups
-Google Bughunters	bughunters.google.com
-awesome-bugbounty-writeups	GitHub
-🗞️ Newsletters & Staying Updated
-Newsletter	Description	Frequency
-Bug Bytes	Weekly bug bounty tips by Intigriti	Weekly
-Pentester Land	Curated write-ups & resources	Weekly
-tl;dr sec	Security newsletter by Clint Gibler	Weekly
-PortSwigger Research	The Daily Swig - Web security news	Daily
-This Week in Security	Weekly security roundup	Weekly
-Unsupervised Learning	Security & AI news by Daniel Miessler	Weekly
-Hive Five Newsletter	Bug bounty newsletter	Weekly
-The Hacker News	Security news	Daily
-🧰 Recon & Automation Workflows
-Complete Recon Frameworks
-Tool	Description	Link
-reconftw	Full recon automation	GitHub
-Osmedeus	Recon workflow engine	GitHub
-LazyRecon	Automated recon by nahamsec	GitHub
-Axiom	Distributed scanning infrastructure	GitHub
-Chomp Scan	Scripted pipeline of tools	GitHub
-AutoRecon	Multi-threaded network recon	GitHub
-Recon Methodology (Step-by-Step)
-text
+1. [How to Use This README](#how-to-use-this-readme)
+2. [Beginner Roadmap](#beginner-roadmap)
+3. [Best Free Courses & Labs](#best-free-courses--labs)
+4. [Paid Courses Worth Considering](#paid-courses-worth-considering)
+5. [Books](#books)
+6. [YouTube Channels & Playlists](#youtube-channels--playlists)
+7. [Live / Real Bug Bounty Reports](#live--real-bug-bounty-reports)
+8. [GitHub Repositories](#github-repositories)
+9. [Blogs, Newsletters & Writeups](#blogs-newsletters--writeups)
+10. [Tools by Workflow](#tools-by-workflow)
+11. [Bug Bounty Platforms](#bug-bounty-platforms)
+12. [Practice Targets & CTFs](#practice-targets--ctfs)
+13. [Methodology Checklist](#methodology-checklist)
+14. [Report Writing Template](#report-writing-template)
+15. [90-Day Learning Plan](#90-day-learning-plan)
+16. [Ethics & Legal Safety](#ethics--legal-safety)
 
-1. Scope Definition → Identify target scope (*.target.com)
-2. Subdomain Enumeration → subfinder, amass, assetfinder, crt.sh
-3. DNS Resolution → dnsx, massdns
-4. Port Scanning → naabu, masscan, nmap
-5. HTTP Probing → httpx
-6. Screenshot → gowitness, eyewitness, aquatone
-7. Content Discovery → ffuf, feroxbuster, gobuster
-8. URL Collection → gau, waybackurls, katana, hakrawler
-9. JavaScript Analysis → LinkFinder, SecretFinder, JSParser
-10. Parameter Discovery → Arjun, paramspider, x8
-11. Vulnerability Scanning → nuclei (with custom templates)
-12. Manual Testing → Burp Suite (the fun part!)
-Useful One-Liners
-Bash
+---
 
-# Find subdomains
-subfinder -d target.com -silent | httpx -silent | tee alive.txt
+## How to Use This README
 
-# Find JS files and extract endpoints
-cat alive.txt | katana -silent | grep "\.js$" | httpx -mc 200 -silent | tee js_files.txt
+If you are new, do **not** jump straight into automation and random scanning. The fastest path is:
 
-# Find parameters in URLs
-cat alive.txt | gau | uro | grep "=" | tee params.txt
+1. Learn web fundamentals.
+2. Learn OWASP Top 10 vulnerabilities.
+3. Practice in legal labs.
+4. Read disclosed real reports.
+5. Pick a beginner-friendly program.
+6. Hunt manually first.
+7. Automate only after you understand what the tools are doing.
 
-# Nuclei scan
-nuclei -l alive.txt -t nuclei-templates/ -severity critical,high -o results.txt
+Recommended first stack:
 
-# FFUF directory bruteforce
-ffuf -u https://target.com/FUZZ -w /path/to/SecLists/Discovery/Web-Content/common.txt -mc 200,301,302,403
+- **Browser:** Firefox / Chromium
+- **Proxy:** Burp Suite Community or Professional
+- **Notes:** Obsidian, Notion, Markdown, or CherryTree
+- **OS:** Ubuntu, Kali, Parrot, or any Linux distro you understand
+- **Core skills:** HTTP, JavaScript, APIs, authentication, authorization, Linux, basic scripting
 
-# Find potential subdomain takeover
-subfinder -d target.com | httpx -silent -status-code -title | grep -i "404\|not found\|heroku\|github"
-📱 Mobile Bug Bounty Resources
-Android
-Resource	Type	Link
-MOBISEC	Course	mobisec.reyammer.io
-Android App Reverse Engineering 101	Workshop	GitHub
-MASTG (Mobile App Security Testing Guide)	Guide	OWASP
-InsecureBankv2	Practice Lab	GitHub
-DIVA (Damn Insecure Vulnerable App)	Practice Lab	GitHub
-iOS
-Resource	Type	Link
-DVIA-v2	Practice Lab	GitHub
-iGoat	Practice Lab	OWASP
-iOS Pentesting Guide	Guide	HackTricks
-Mobile Tools
-Tool	Platform	Description
-Frida	Both	Dynamic instrumentation toolkit
-Objection	Both	Runtime mobile exploration
-MobSF	Both	Mobile Security Framework
-Jadx	Android	DEX to Java decompiler
-APKTool	Android	APK reverse engineering
-Hopper	iOS	Disassembler
-☁️ API & Cloud Security
-API Security
-Resource	Type	Link
-APIsec University	Course	Free courses
-OWASP API Top 10	Guide	The standard
-crAPI	Lab	Practice API hacking
-VAmPI	Lab	Vulnerable API
-Hacking APIs Book	Book	By Corey Ball
-Postman	Tool	API testing platform
-Insomnia	Tool	API client
-Cloud Security
-Resource	Type	Link
-CloudGoat	Lab	AWS vulnerable setup
-flAWS	Lab	AWS CTF challenges
-flAWS2	Lab	AWS CTF challenges v2
-Sadcloud	Lab	Terraform vulnerable infra
-GCPGoat	Lab	GCP vulnerable setup
-AzureGoat	Lab	Azure vulnerable setup
-HackTricks Cloud	Guide	Cloud pentesting guide
-Prowler	Tool	Cloud security assessment
-💡 Tips from Top Hunters
-Mindset & Strategy
-"Hack where others aren't looking. If a program has 1000 hackers testing the main web app, look at the mobile app, APIs, or acquisitions." — Jason Haddix
+---
 
-"Read every single disclosed report on the program you're targeting. Understand what has already been found." — NahamSec
+## Beginner Roadmap
 
-"Consistency beats intensity. Hunt for 2 hours every day instead of 14 hours once a week." — STÖK
+### Phase 1 — Web & Security Fundamentals
 
-"Automate the boring stuff. Recon should be running while you sleep." — @pdiscoveryio
+Learn these before hunting:
 
-"Don't just find bugs — understand the business impact. A well-written report with clear impact is worth more than a poorly reported critical." — Sam Curry
+- HTTP requests/responses
+- Cookies and sessions
+- Same-Origin Policy
+- CORS
+- HTML, JavaScript, JSON
+- REST and GraphQL APIs
+- Authentication vs authorization
+- OAuth basics
+- Linux command line
+- Git and GitHub
+- Basic Python or JavaScript scripting
 
-Practical Tips
-text
+Resources:
 
-✅ DO:
-  - Start with VDPs (Vulnerability Disclosure Programs) before paid programs
-  - Read EVERY disclosed report on your target
-  - Build your own recon pipeline
-  - Take detailed notes (use Notion, Obsidian, or similar)
-  - Network with other hunters
-  - Write quality reports with POC and impact
-  - Focus on understanding, not just tool-running
-  - Learn to code (Python, JavaScript, Go)
-  - Be patient — first bounty might take weeks/months
-  - Stay updated on new vulnerability classes
+- [MDN Web Docs](https://developer.mozilla.org/)
+- [HTTP Overview - MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 
-❌ DON'T:
-  - Don't test out of scope
-  - Don't use automated scanners without understanding output
-  - Don't submit duplicates without checking
-  - Don't give up after rejection
-  - Don't rely on a single tool or technique
-  - Don't ignore the basics (recon wins bounties)
-  - Don't compare your journey to others
-  - Don't use someone else's POC without understanding it
-  - Don't forget to screenshot everything
-  - Don't burn yourself out
-🔗 Quick Reference Links
-Online Tools
-Tool	Purpose	Link
-crt.sh	Certificate transparency logs	crt.sh
-SecurityTrails	DNS & domain intelligence	securitytrails.com
-BuiltWith	Technology profiler	builtwith.com
-Wappalyzer	Technology detection	wappalyzer.com
-CyberChef	Data encoder/decoder	gchq.github.io
-jwt.io	JWT decoder/debugger	jwt.io
-Webhook.site	HTTP request catcher	webhook.site
-Collaborator Everywhere	OOB testing (Burp Extension)	PortSwigger BApp Store
-DNSDumpster	DNS reconnaissance	dnsdumpster.com
-VirusTotal	URL/File/Domain scanner	virustotal.com
-Wayback Machine	Historical website data	web.archive.org
-Google Dorking	Advanced Google search	google.com
-Google Dork Templates for Bug Bounty
-text
+### Phase 2 — Web Vulnerabilities
 
-site:target.com inurl:admin
-site:target.com ext:php inurl:?
-site:target.com intitle:"index of"
-site:target.com inurl:login
-site:target.com filetype:pdf
-site:target.com inurl:api
-"target.com" site:pastebin.com
-"target.com" site:github.com password|secret|token|api_key
-inurl:target.com ext:env | ext:log | ext:cfg | ext:yml
-📊 Report Writing
-Report Templates
-Resource	Description
-HackerOne Report Template	Official H1 guidelines
-Bugcrowd VRT	Vulnerability Rating Taxonomy
-CVSS Calculator	Vulnerability severity scoring
-Report Writing Tips
-Markdown
+Prioritize these for bug bounty:
 
-## Good Report Structure:
+- IDOR / Broken Access Control
+- XSS
+- CSRF
+- SQL Injection
+- SSRF
+- File Upload bugs
+- Path Traversal / LFI
+- Authentication bypass
+- Account takeover chains
+- Business logic bugs
+- Race conditions
+- CORS misconfiguration
+- OAuth / SSO bugs
+- GraphQL bugs
+- API authorization flaws
+- Subdomain takeover
+- Sensitive information disclosure
 
-### Title
-Clear, concise vulnerability description
+### Phase 3 — Real Hunting
 
-### Summary
-Brief overview of the vulnerability
+Start with:
 
-### Severity
-CVSS score with justification
+- Programs with clear scopes
+- Newer or less crowded programs
+- VDPs for practice, but remember they may not pay
+- Mobile/API-heavy programs if you enjoy app/API testing
+- Smaller SaaS apps where business logic matters
 
-### Steps to Reproduce
-1. Step-by-step instructions
-2. Include exact URLs, parameters
-3. Include screenshots at every step
-4. Make it reproducible by anyone
+Avoid early on:
 
-### Proof of Concept
-Working exploit code or detailed screenshots
+- Overcrowded public programs
+- Huge wildcard scopes without methodology
+- Crypto/Web3 unless you understand smart contracts
+- Programs with vague rules
 
-### Impact
-What can an attacker do? Business impact?
+---
 
-### Remediation
-Suggested fix (shows expertise)
+## Best Free Courses & Labs
 
-### References
-Links to relevant resources (CWE, OWASP)
-🏆 Notable Bug Bounty Hunters to Study
-Hunter	Known For	Where to Follow
-Frans Rosén	Creative attack chains	@fransrosen
-Sam Curry	Mega findings (Apple, Starbucks)	samcurry.net
-Orange Tsai	Server-side research	blog.orange.tw
-James Kettle	HTTP smuggling, prototype pollution	@albinowax
-Jason Haddix	Methodology, recon	@jhaddix
-Youssef Sammouda	Facebook/Meta bugs	ysamm.com
-Ron Chan	Various platforms	@ngalongc
-Corben Leo	Creative findings	corben.io
-Harsh Jaiswal	Edge cases, race conditions	@rootxharsh
-Ben Sadeghipour (NahamSec)	Community building, recon	@NahamSec
-📈 Progression Tracker
-Use this to track your learning progress:
+### 1. PortSwigger Web Security Academy
 
-text
+**Link:** https://portswigger.net/web-security
 
-□ Phase 1: Foundations (Weeks 1-4)
-  □ Networking basics (TCP/IP, DNS, HTTP)
-  □ Linux command line proficiency
-  □ HTML, CSS, JavaScript basics
-  □ Understanding of web architecture
-  □ OWASP Top 10 study
-  
-□ Phase 2: Skill Building (Weeks 5-12)
-  □ Complete PortSwigger Academy (all topics)
-  □ Burp Suite proficiency
-  □ TryHackMe Bug Bounty path
-  □ Hacker101 CTF (at least 10 flags)
-  □ Read "Real-World Bug Hunting" or "Bug Bounty Bootcamp"
-  
-□ Phase 3: Practice (Weeks 13-20)
-  □ Hack The Box machines (10+)
-  □ PentesterLab exercises
-  □ Read 50+ disclosed bug bounty reports
-  □ Build basic recon pipeline
-  □ Practice report writing
-  
-□ Phase 4: Real Hunting (Week 21+)
-  □ Start with VDP programs
-  □ Submit first vulnerability report
-  □ Move to paid programs
-  □ Earn first bounty! 🎉
-  □ Develop specialization
-  □ Build automation
-  □ Contribute to community
-🤝 Contributing
-This is a living document! If you have resources to add or improvements to suggest:
+Probably the best free web security learning platform. It has topic-based explanations and hands-on labs for SQLi, XSS, CSRF, SSRF, access control, deserialization, race conditions, OAuth, GraphQL, request smuggling, and more.
 
-Fork this repository
-Add your resource in the appropriate section
-Submit a Pull Request
-Guidelines:
-Only add high-quality, verified resources
-Include a brief description
-Categorize appropriately
-Check for duplicates before adding
-⚠️ Legal Disclaimer
-Always ensure you have proper authorization before testing any system. Only test on programs that explicitly allow security testing. Unauthorized access to computer systems is illegal. Always follow the program's rules of engagement, scope, and responsible disclosure guidelines.
+Best path:
 
-⭐ Star This Repo
-If you found this helpful, please give it a ⭐ to help others discover it!
+1. SQL Injection
+2. Authentication
+3. Access Control
+4. XSS
+5. CSRF
+6. SSRF
+7. File Upload
+8. CORS
+9. OAuth
+10. Race Conditions
+11. GraphQL
+12. HTTP Request Smuggling
 
-<div align="center">
-Happy Hunting! 🐛💰
+Also useful:
 
-"The best bug bounty hunter is not the one with the most tools, but the one who understands the application best."
+- [All PortSwigger Labs](https://portswigger.net/web-security/all-labs)
+- [Burp Suite Documentation](https://portswigger.net/burp/documentation)
+- [Burp Suite Training](https://portswigger.net/training)
 
-Made with ❤️ for the Bug Bounty Community
+### 2. Hacker101
 
-</div>
-Last Updated: 2026 | Maintained by: Ashiii
+**Link:** https://www.hacker101.com/
 
-Note: Links are verified at time of writing. If you find broken links, please open an issue.
+Free training by HackerOne. Good for beginners and includes videos plus CTF challenges.
+
+Useful links:
+
+- [Hacker101 Videos](https://www.hacker101.com/videos)
+- [Hacker101 CTF](https://ctf.hacker101.com/)
+
+### 3. Bugcrowd University
+
+**Link:** https://www.bugcrowd.com/hackers/bugcrowd-university/
+
+Free material focused on bug bounty methodology, vulnerability classes, and report writing.
+
+### 4. OWASP Web Security Testing Guide
+
+**Link:** https://owasp.org/www-project-web-security-testing-guide/
+
+A must-read reference for structured web application testing.
+
+### 5. PentesterLab
+
+**Link:** https://pentesterlab.com/
+
+Great practical exercises. Some free content, but the paid plan is valuable if you like guided labs.
+
+### 6. TryHackMe
+
+**Link:** https://tryhackme.com/
+
+Beginner-friendly rooms for web security, Linux, networking, and basic pentesting.
+
+Suggested rooms/searches:
+
+- OWASP Top 10
+- IDOR
+- SSRF
+- Burp Suite
+- Web Fundamentals
+- Authentication bypass
+
+### 7. Hack The Box Academy
+
+**Link:** https://academy.hackthebox.com/
+
+High-quality structured modules. Useful for web, API, Linux, privilege escalation, and general pentesting knowledge.
+
+### 8. Web Security Dojo / Damn Vulnerable Apps
+
+Use these only locally or in intentionally vulnerable environments:
+
+- [OWASP WebGoat](https://owasp.org/www-project-webgoat/)
+- [DVWA](https://dvwa.co.uk/)
+- [Juice Shop](https://owasp.org/www-project-juice-shop/)
+- [bWAPP](http://www.itsecgames.com/)
+- [VulnHub](https://www.vulnhub.com/)
+
+---
+
+## Paid Courses Worth Considering
+
+> Paid courses are optional. You can get very far with PortSwigger, Hacker101, OWASP, public reports, and consistent practice.
+
+### 1. BugBountyHunter
+
+**Link:** https://www.bugbountyhunter.com/
+
+Created by zseano. Very practical for methodology, recon, web bugs, and realistic bug bounty workflows.
+
+### 2. PentesterLab Pro
+
+**Link:** https://pentesterlab.com/
+
+Excellent for hands-on web vulnerability learning.
+
+### 3. TCM Security Courses
+
+**Link:** https://academy.tcm-sec.com/
+
+Useful for practical ethical hacking, web app testing, Linux, networking, and foundational skills.
+
+### 4. Hack The Box Academy
+
+**Link:** https://academy.hackthebox.com/
+
+Strong structured modules, especially if you want to grow beyond web bug bounty into pentesting.
+
+### 5. APIsec University
+
+**Link:** https://www.apisecuniversity.com/
+
+Good for API security, which is highly relevant for modern bug bounty hunting.
+
+---
+
+## Books
+
+### Must Read
+
+1. **Real-World Bug Hunting** — Peter Yaworski  
+   Link: https://nostarch.com/bughunting  
+   Practical bug bounty case studies based on real reports.
+
+2. **Web Application Hacker's Handbook, 2nd Edition** — Dafydd Stuttard & Marcus Pinto  
+   Link: https://www.wiley.com/en-us/The+Web+Application+Hacker%27s+Handbook%3A+Finding+and+Exploiting+Security+Flaws%2C+2nd+Edition-p-9781118026472  
+   Older, but still one of the most respected web hacking books.
+
+3. **Web Hacking 101** — Peter Yaworski  
+   Link: https://leanpub.com/web-hacking-101  
+   Beginner-friendly and based on real bug bounty reports.
+
+4. **Bug Bounty Bootcamp** — Vickie Li  
+   Link: https://nostarch.com/bug-bounty-bootcamp  
+   Great beginner-to-intermediate introduction to bug bounty methodology.
+
+### Strong Additions
+
+5. **Hacking APIs** — Corey Ball  
+   Link: https://nostarch.com/hacking-apis  
+   Very useful because many modern bounty targets are API-heavy.
+
+6. **The Tangled Web** — Michal Zalewski  
+   Link: https://nostarch.com/tangledweb  
+   Helps you understand browser security deeply.
+
+7. **Black Hat Python, 2nd Edition** — Justin Seitz & Tim Arnold  
+   Link: https://nostarch.com/black-hat-python2E  
+   Useful for scripting and automation.
+
+8. **Serious Cryptography** — Jean-Philippe Aumasson  
+   Link: https://nostarch.com/seriouscrypto  
+   Optional, but valuable for understanding crypto mistakes.
+
+---
+
+## YouTube Channels & Playlists
+
+### Best Bug Bounty Channels
+
+1. **NahamSec**  
+   Link: https://www.youtube.com/c/Nahamsec  
+   Bug bounty interviews, recon, live hacking, methodology, community knowledge.
+
+2. **STÖK**  
+   Link: https://www.youtube.com/c/STOKfredrik  
+   Bug bounty mindset, recon, real-world techniques, high-quality production.
+
+3. **InsiderPhD**  
+   Link: https://www.youtube.com/c/InsiderPhD  
+   Very beginner-friendly explanations, especially for first bugs.
+
+4. **Jason Haddix**  
+   Link: https://www.youtube.com/c/jhaddix  
+   Famous for bug bounty methodology and recon talks.
+
+5. **TomNomNom**  
+   Link: https://www.youtube.com/c/TomNomNomDotCom  
+   Recon, automation, tooling, command-line workflows.
+
+6. **LiveOverflow**  
+   Link: https://www.youtube.com/c/LiveOverflow  
+   Deep security fundamentals, exploitation, CTF mindset.
+
+7. **The Cyber Mentor**  
+   Link: https://www.youtube.com/c/TheCyberMentor  
+   Practical ethical hacking and web app testing.
+
+8. **PwnFunction**  
+   Link: https://www.youtube.com/c/PwnFunction  
+   Excellent visual explanations of web vulnerabilities.
+
+9. **Rana Khalil**  
+   Link: https://www.youtube.com/c/RanaKhalil101  
+   PortSwigger lab walkthroughs and web security explanations.
+
+10. **Farah Hawa**  
+    Link: https://www.youtube.com/c/FarahHawa  
+    Bug bounty, recon, and vulnerability walkthroughs.
+
+### Playlists / Specific Content to Search
+
+- `NahamSec Bug Bounty for Beginners`
+- `Jason Haddix Bug Bounty Methodology`
+- `STÖK Bug Bounty Reports Explained`
+- `InsiderPhD Finding Your First Bug`
+- `Rana Khalil PortSwigger Labs`
+- `PwnFunction XSS CSRF SSRF`
+- `TomNomNom Recon`
+
+---
+
+## Live / Real Bug Bounty Reports
+
+Reading real reports is one of the fastest ways to learn what actually gets paid.
+
+### 1. HackerOne Hacktivity
+
+**Link:** https://hackerone.com/hacktivity
+
+Use filters:
+
+- Disclosed reports
+- Severity: High / Critical
+- Weakness: IDOR, SSRF, XSS, SQLi, OAuth, Race Condition
+- Bounty awarded
+- Program name
+
+### 2. GitHub Mirror of Public HackerOne Reports
+
+**Link:** https://github.com/reddelexc/hackerone-reports
+
+Useful for searching public reports by vulnerability type, program, popularity, and bounty.
+
+### 3. Bugcrowd Disclosures
+
+**Link:** https://bugcrowd.com/disclosures
+
+Public vulnerability disclosures from Bugcrowd programs.
+
+### 4. Intigriti Blog & Hackademy
+
+**Link:** https://blog.intigriti.com/  
+**Hackademy:** https://www.intigriti.com/researchers/hackademy
+
+Great for modern bug bounty writeups and vulnerability tutorials.
+
+### 5. Google VRP Reports / Rules
+
+**Link:** https://bughunters.google.com/
+
+Useful for understanding high-quality reporting standards and common valid/invalid issues.
+
+### 6. Microsoft MSRC
+
+**Link:** https://msrc.microsoft.com/report/vulnerability
+
+Good for understanding responsible disclosure and cloud/security program expectations.
+
+### How to Study Real Reports
+
+For every report, write down:
+
+- Vulnerability class
+- Affected endpoint
+- Root cause
+- Exploitation steps
+- Impact
+- Why it was accepted
+- What made it duplicate or unique
+- How you could have found it
+- What detection checklist you can reuse
+
+---
+
+## GitHub Repositories
+
+### Essential Knowledge Bases
+
+1. **PayloadsAllTheThings**  
+   https://github.com/swisskyrepo/PayloadsAllTheThings  
+   Payloads and explanations for many vulnerability classes.
+
+2. **HackTricks**  
+   https://github.com/HackTricks-wiki/hacktricks  
+   Huge offensive security knowledge base.
+
+3. **OWASP WSTG**  
+   https://github.com/OWASP/wstg  
+   Web Security Testing Guide source.
+
+4. **OWASP Cheat Sheet Series**  
+   https://github.com/OWASP/CheatSheetSeries  
+   Defensive explanations that help you understand root causes.
+
+5. **SecLists**  
+   https://github.com/danielmiessler/SecLists  
+   Wordlists for fuzzing, discovery, parameters, usernames, passwords, etc.
+
+6. **Awesome Bug Bounty**  
+   https://github.com/djadmin/awesome-bug-bounty  
+   Large collection of bug bounty resources.
+
+7. **NahamSec Beginner Resources**  
+   https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters  
+   Beginner-friendly vulnerability resources.
+
+8. **Bug Bounty Beginner Roadmap**  
+   https://github.com/bittentech/Bug-Bounty-Beginner-Roadmap  
+   Roadmap-style collection of resources.
+
+9. **HackerOne Public Reports Mirror**  
+   https://github.com/reddelexc/hackerone-reports  
+   Searchable public report archive.
+
+10. **Bug Bounty Checklist**  
+    https://github.com/sehno/Bug-bounty/blob/master/bugbounty_checklist.md  
+    Practical checklist for web app testing.
+
+### Tool Repositories
+
+- **ProjectDiscovery Tools** — https://github.com/projectdiscovery
+- **nuclei** — https://github.com/projectdiscovery/nuclei
+- **nuclei-templates** — https://github.com/projectdiscovery/nuclei-templates
+- **subfinder** — https://github.com/projectdiscovery/subfinder
+- **httpx** — https://github.com/projectdiscovery/httpx
+- **katana** — https://github.com/projectdiscovery/katana
+- **naabu** — https://github.com/projectdiscovery/naabu
+- **Amass** — https://github.com/owasp-amass/amass
+- **ffuf** — https://github.com/ffuf/ffuf
+- **feroxbuster** — https://github.com/epi052/feroxbuster
+- **ParamSpider** — https://github.com/devanshbatham/ParamSpider
+- **Arjun** — https://github.com/s0md3v/Arjun
+- **waybackurls** — https://github.com/tomnomnom/waybackurls
+- **gau** — https://github.com/lc/gau
+- **qsreplace** — https://github.com/tomnomnom/qsreplace
+- **gf** — https://github.com/tomnomnom/gf
+- **Gf-Patterns** — https://github.com/1ndianl33t/Gf-Patterns
+- **LinkFinder** — https://github.com/GerbenJavado/LinkFinder
+- **SecretFinder** — https://github.com/m4ll0k/SecretFinder
+- **git-dumper** — https://github.com/arthaud/git-dumper
+- **Autorize Burp Extension** — https://github.com/Quitten/Autorize
+- **Logger++ Burp Extension** — https://github.com/nccgroup/LoggerPlusPlus
+
+---
+
+## Blogs, Newsletters & Writeups
+
+### High-Value Blogs
+
+- PortSwigger Research — https://portswigger.net/research
+- Intigriti Blog — https://blog.intigriti.com/
+- Bugcrowd Blog — https://www.bugcrowd.com/blog/
+- HackerOne Blog — https://www.hackerone.com/blog
+- ProjectDiscovery Blog — https://projectdiscovery.io/blog
+- Assetnote Blog — https://www.assetnote.io/resources/research
+- Bishop Fox Blog — https://bishopfox.com/blog
+- Detectify Labs — https://labs.detectify.com/
+- YesWeHack Blog — https://www.yeswehack.com/blog
+- GitHub Security Lab — https://github.blog/security/
+
+### Individual Researchers / Writeups to Follow
+
+Search these names on Twitter/X, blogs, GitHub, YouTube, or Medium:
+
+- zseano
+- NahamSec
+- STÖK
+- Jason Haddix
+- TomNomNom
+- hakluke
+- Orange Tsai
+- James Kettle
+- Frans Rosén
+- Sam Curry
+- LiveOverflow
+- Jobert Abma
+- Alyssa Herrera
+- Vickie Li
+- Peter Yaworski
+
+### Newsletters
+
+- TLDR Security — https://tldrsec.com/
+- Security Weekly — https://securityweekly.com/
+- PortSwigger Daily Swig — https://portswigger.net/daily-swig
+- ProjectDiscovery Newsletter — https://projectdiscovery.io/
+
+---
+
+## Tools by Workflow
+
+> Tools do not replace understanding. Use them to support manual testing, not to spam targets.
+
+### Reconnaissance
+
+- `amass` — asset discovery
+- `subfinder` — passive subdomain discovery
+- `assetfinder` — subdomain discovery
+- `dnsx` — DNS probing
+- `httpx` — live host probing
+- `naabu` — port scanning
+- `nmap` — network scanning
+- `gowitness` / `aquatone` — screenshots
+- `katana` — crawling
+- `hakrawler` — crawling
+- `waybackurls` / `gau` — historical URLs
+
+### Content Discovery / Fuzzing
+
+- `ffuf`
+- `feroxbuster`
+- `dirsearch`
+- `SecLists`
+
+### Parameter Discovery
+
+- `Arjun`
+- `ParamSpider`
+- `x8`
+- `waybackurls`
+- `gau`
+
+### Vulnerability Scanning
+
+- `nuclei`
+- `nuclei-templates`
+- `dalfox` for XSS assistance
+- `sqlmap` for SQLi confirmation where allowed
+
+### JavaScript Analysis
+
+- `LinkFinder`
+- `SecretFinder`
+- `xnLinkFinder`
+- Browser DevTools
+- Burp Suite search
+
+### Burp Suite Extensions
+
+Install from BApp Store when possible:
+
+- Autorize — access control testing
+- Logger++ — better logging
+- Param Miner — hidden parameter discovery
+- Turbo Intruder — advanced race/fuzz testing
+- Collaborator Everywhere — external interaction detection
+- Retire.js — vulnerable JS library detection
+- JSON Web Tokens — JWT testing
+- Upload Scanner — file upload testing
+
+### OSINT Sources
+
+- Shodan — https://www.shodan.io/
+- Censys — https://search.censys.io/
+- SecurityTrails — https://securitytrails.com/
+- crt.sh — https://crt.sh/
+- URLScan — https://urlscan.io/
+- Wayback Machine — https://web.archive.org/
+- GitHub Search — https://github.com/search
+
+---
+
+## Bug Bounty Platforms
+
+### Main Platforms
+
+1. **HackerOne**  
+   https://www.hackerone.com/  
+   Largest ecosystem, many public and private programs, Hacktivity, Hacker101.
+
+2. **Bugcrowd**  
+   https://www.bugcrowd.com/  
+   Strong platform, Bugcrowd University, many public programs.
+
+3. **Intigriti**  
+   https://www.intigriti.com/  
+   Popular in Europe, good community and Hackademy content.
+
+4. **YesWeHack**  
+   https://www.yeswehack.com/  
+   Good European/global programs.
+
+5. **Synack**  
+   https://www.synack.com/red-team/  
+   Invite/application-based, more controlled environment.
+
+6. **Immunefi**  
+   https://immunefi.com/  
+   Web3/smart contract focused. Only approach if you understand blockchain and smart contract security.
+
+### Company-Run Programs
+
+- Google Bug Hunters — https://bughunters.google.com/
+- Microsoft MSRC — https://msrc.microsoft.com/report/vulnerability
+- Meta Bug Bounty — https://www.facebook.com/whitehat
+- GitHub Security Bug Bounty — https://bounty.github.com/
+- Apple Security Bounty — https://security.apple.com/bounty/
+
+---
+
+## Practice Targets & CTFs
+
+### Web-Focused
+
+- PortSwigger Labs — https://portswigger.net/web-security/all-labs
+- OWASP Juice Shop — https://owasp.org/www-project-juice-shop/
+- WebGoat — https://owasp.org/www-project-webgoat/
+- DVWA — https://dvwa.co.uk/
+- PentesterLab — https://pentesterlab.com/
+- Hack The Box Academy — https://academy.hackthebox.com/
+- TryHackMe — https://tryhackme.com/
+
+### CTFs
+
+- Hacker101 CTF — https://ctf.hacker101.com/
+- picoCTF — https://picoctf.org/
+- OverTheWire — https://overthewire.org/wargames/
+- Root-Me — https://www.root-me.org/
+- PortSwigger Web Security Academy — https://portswigger.net/web-security
+
+---
+
+## Methodology Checklist
+
+### Before You Hunt
+
+- [ ] Read scope carefully
+- [ ] Check out-of-scope vulnerabilities
+- [ ] Check rate limits
+- [ ] Check automation policy
+- [ ] Check whether social engineering is forbidden
+- [ ] Check whether DoS testing is forbidden
+- [ ] Create test accounts if allowed
+- [ ] Set up Burp project
+- [ ] Start detailed notes
+
+### Recon
+
+- [ ] Identify root domains
+- [ ] Enumerate subdomains
+- [ ] Probe live hosts
+- [ ] Screenshot live apps
+- [ ] Fingerprint tech stacks
+- [ ] Collect historical URLs
+- [ ] Collect JavaScript files
+- [ ] Extract endpoints from JS
+- [ ] Discover parameters
+- [ ] Identify login panels
+- [ ] Identify APIs
+- [ ] Identify mobile/API endpoints
+- [ ] Search GitHub for leaked secrets or internal endpoints
+
+### Manual App Testing
+
+- [ ] Map roles and permissions
+- [ ] Test IDOR across users
+- [ ] Test vertical privilege escalation
+- [ ] Test horizontal privilege escalation
+- [ ] Test password reset flow
+- [ ] Test email change flow
+- [ ] Test MFA flow
+- [ ] Test OAuth/SSO flow
+- [ ] Test invitation flow
+- [ ] Test file uploads
+- [ ] Test export/import features
+- [ ] Test webhooks
+- [ ] Test GraphQL introspection and authorization
+- [ ] Test CORS policy
+- [ ] Test business logic abuse
+- [ ] Test race conditions where safe and allowed
+
+### Common High-Value Bug Ideas
+
+- Change `user_id`, `account_id`, `org_id`, `team_id`, `invoice_id`, `file_id`
+- Replay requests after logout or role downgrade
+- Try old invitations after permission changes
+- Abuse email change before verification
+- Check if deleted users still have access
+- Test cross-tenant object access
+- Compare mobile API vs web API authorization
+- Look for admin-only API endpoints exposed in JavaScript
+- Check export endpoints for data leakage
+- Check webhooks for SSRF-like behavior
+- Test file upload processing and metadata exposure
+
+---
+
+## Report Writing Template
+
+```markdown
+# Title
+Clear vulnerability title with affected asset and impact.
+
+Example: IDOR allows any user to download invoices from other organizations
+
+## Summary
+Briefly explain the vulnerability and why it matters.
+
+## Affected Asset
+- Program: 
+- Domain/API: 
+- Endpoint: 
+- Parameter: 
+
+## Severity
+Suggested severity: Low / Medium / High / Critical
+
+## Steps to Reproduce
+1. Create two accounts: Attacker and Victim.
+2. Login as Victim and create an invoice.
+3. Capture the request to download the invoice.
+4. Login as Attacker.
+5. Replace the invoice ID with Victim's invoice ID.
+6. Observe that the attacker can download the victim invoice.
+
+## Proof of Concept
+Include safe screenshots, HTTP requests, response snippets, or a short video.
+Do not expose unnecessary personal data.
+
+## Impact
+Explain the real-world risk:
+- Unauthorized access to sensitive invoice data
+- Cross-tenant data exposure
+- Privacy/compliance impact
+
+## Remediation
+Implement server-side authorization checks to verify the requesting user has access to the requested invoice's organization.
+
+## Timeline / Notes
+Optional.
+```
+
+### Reporting Tips
+
+- Keep the title specific.
+- Make reproduction steps deterministic.
+- Show impact, not just payload execution.
+- Avoid exaggeration.
+- Include affected endpoints.
+- Include account IDs used for testing.
+- Include screenshots or video if helpful.
+- Redact secrets and personal data.
+- Suggest remediation.
+- Be polite with triagers.
+
+---
+
+## 90-Day Learning Plan
+
+### Days 1–15: Foundations
+
+- Learn HTTP, cookies, sessions, CORS, SOP.
+- Complete basic PortSwigger labs for SQLi, XSS, CSRF.
+- Learn Burp Suite basics.
+- Read OWASP Top 10.
+
+Deliverables:
+
+- 30 PortSwigger labs completed
+- Notes for each vulnerability class
+- Burp configured and comfortable
+
+### Days 16–30: Access Control & Auth
+
+- Deep dive into IDOR and broken access control.
+- Study authentication bugs.
+- Practice with two-account testing.
+- Read 20 disclosed HackerOne reports about IDOR/auth.
+
+Deliverables:
+
+- 20 access control labs
+- Personal IDOR checklist
+- 10 summarized real reports
+
+### Days 31–45: Recon & JavaScript
+
+- Learn subdomain enumeration.
+- Learn URL collection.
+- Learn JS endpoint extraction.
+- Learn GitHub dorking responsibly.
+
+Deliverables:
+
+- Recon workflow documented
+- Tool setup completed
+- Practice on intentionally allowed targets only
+
+### Days 46–60: APIs & Business Logic
+
+- Learn REST API testing.
+- Learn GraphQL basics.
+- Practice authorization testing on APIs.
+- Study business logic reports.
+
+Deliverables:
+
+- API testing checklist
+- 20 API/security labs
+- 10 real API bug reports summarized
+
+### Days 61–75: Advanced Web Bugs
+
+- SSRF
+- File upload
+- Race conditions
+- OAuth
+- CORS
+- Request smuggling basics
+
+Deliverables:
+
+- 40 advanced labs
+- Notes with payloads and detection ideas
+- Safe testing rules for each bug class
+
+### Days 76–90: Real Program Hunting
+
+- Pick 2–3 public programs.
+- Read their policy deeply.
+- Map the application manually.
+- Hunt for access control and business logic bugs.
+- Write practice reports even if you do not submit.
+
+Deliverables:
+
+- 3 target notes
+- 1 complete methodology writeup
+- At least 1 valid-quality report draft
+
+---
+
+## Ethics & Legal Safety
+
+Always:
+
+- Test only in scope.
+- Stop if you accidentally access sensitive data.
+- Report promptly and responsibly.
+- Do not exfiltrate data.
+- Do not modify or delete user data.
+- Do not perform DoS unless explicitly allowed.
+- Do not social engineer employees or customers.
+- Do not use stolen credentials.
+- Respect rate limits.
+- Keep clear notes of what you tested.
+
+If unsure, ask the program before testing.
+
+---
+
+## Final Advice
+
+Bug bounty rewards patience and depth. The best hunters are not the ones who run the most tools; they are the ones who understand applications, notice broken assumptions, and explain impact clearly.
+
+Focus on:
+
+- Manual testing
+- Access control
+- APIs
+- Business logic
+- Reading real reports
+- Writing excellent reports
+- Building repeatable methodology
+
+Happy and responsible hunting. 🐞
