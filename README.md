@@ -247,6 +247,18 @@ Good for API security, which is highly relevant for modern bug bounty hunting.
 
 ### Must Read
 
+### Reading Order
+
+If you are new, read in this sequence:
+
+1. Bug Bounty Bootcamp — gives you the framework first
+2. Real-World Bug Hunting — case studies make sense after you have the framework
+3. Web Application Hacker's Handbook — fills in the taxonomy
+4. Hacking APIs — once you are comfortable with web, move to APIs
+5. Black Hat GraphQL — specialize when ready
+6. The Tangled Web — for deeper browser-side understanding
+7. A Bug Hunter's Diary — mindset book, read when you feel stuck
+
 1. **Real-World Bug Hunting** — Peter Yaworski  
    Link: https://nostarch.com/bughunting  
    Practical bug bounty case studies based on real reports.
@@ -262,6 +274,7 @@ Good for API security, which is highly relevant for modern bug bounty hunting.
 4. **Bug Bounty Bootcamp** — Vickie Li  
    Link: https://nostarch.com/bug-bounty-bootcamp  
    Great beginner-to-intermediate introduction to bug bounty methodology.
+   
 
 ### Strong Additions
 
@@ -280,6 +293,8 @@ Good for API security, which is highly relevant for modern bug bounty hunting.
 8. **Serious Cryptography** — Jean-Philippe Aumasson  
    Link: https://nostarch.com/seriouscrypto  
    Optional, but valuable for understanding crypto mistakes.
+
+   
 
 ---
 
