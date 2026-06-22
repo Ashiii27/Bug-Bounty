@@ -2,8 +2,26 @@
 
 > A curated, practical roadmap and resource list for becoming a responsible bug bounty hunter.
 >
-> **Last curated:** 2026-06-21  
+> **Last curated:** 2026-06-22  
 > **Rule #0:** Only test systems where you have explicit permission. Always read program scope, rules of engagement, rate limits, and disclosure policies before touching a target.
+
+---
+
+## Repository Navigation
+
+This repo is organized so the main README acts as the landing page, while deeper notes live in dedicated folders.
+
+| Section | Purpose |
+|---|---|
+| [`docs/`](docs/) | Getting started, ethics, roadmap, methodology, and report writing |
+| [`resources/`](resources/) | Courses, books, YouTube, blogs, GitHub repos, labs, platforms, communities |
+| [`vulnerabilities/`](vulnerabilities/) | Vulnerability-specific notes: XSS, IDOR, SSRF, OAuth, GraphQL, etc. |
+| [`methodology/`](methodology/) | Recon, manual testing, API testing, JavaScript analysis, access control testing |
+| [`checklists/`](checklists/) | Practical testing checklists |
+| [`tools/`](tools/) | Tools grouped by workflow |
+| [`templates/`](templates/) | Report, notes, target profile, recon, and disclosure templates |
+| [`learning-paths/`](learning-paths/) | Beginner, intermediate, advanced, API, mobile, recon-focused paths |
+| [`writeups/`](writeups/) | Public report analysis and report study templates |
 
 ---
 
@@ -247,18 +265,6 @@ Good for API security, which is highly relevant for modern bug bounty hunting.
 
 ### Must Read
 
-### Reading Order
-
-If you are new, read in this sequence:
-
-1. Bug Bounty Bootcamp — gives you the framework first
-2. Real-World Bug Hunting — case studies make sense after you have the framework
-3. Web Application Hacker's Handbook — fills in the taxonomy
-4. Hacking APIs — once you are comfortable with web, move to APIs
-5. Black Hat GraphQL — specialize when ready
-6. The Tangled Web — for deeper browser-side understanding
-7. A Bug Hunter's Diary — mindset book, read when you feel stuck
-
 1. **Real-World Bug Hunting** — Peter Yaworski  
    Link: https://nostarch.com/bughunting  
    Practical bug bounty case studies based on real reports.
@@ -274,7 +280,6 @@ If you are new, read in this sequence:
 4. **Bug Bounty Bootcamp** — Vickie Li  
    Link: https://nostarch.com/bug-bounty-bootcamp  
    Great beginner-to-intermediate introduction to bug bounty methodology.
-   
 
 ### Strong Additions
 
@@ -293,8 +298,6 @@ If you are new, read in this sequence:
 8. **Serious Cryptography** — Jean-Philippe Aumasson  
    Link: https://nostarch.com/seriouscrypto  
    Optional, but valuable for understanding crypto mistakes.
-
-   
 
 ---
 
@@ -531,20 +534,6 @@ Search these names on Twitter/X, blogs, GitHub, YouTube, or Medium:
 - ProjectDiscovery Newsletter — https://projectdiscovery.io/
 
 ---
-### Daily Reading Habit (Do This Every Day)
-
-Read at least 1–2 real writeups daily. These researchers produce the highest-signal content:
-
-- **Orange Tsai** — https://blog.orange.tw/ — SSRF, RCE, parser logic bugs, critical chains
-- **Sam Curry** — https://samcurry.net/blog — account takeover chains, real targets like Tesla/Apple
-- **James Kettle** — https://skeletonscribe.net/ — HTTP request smuggling, cache poisoning, research-grade bugs
-- **Frans Rosén** — https://labs.detectify.com/author/fransrosen/ — OAuth, CORS, modern web bugs
-- **Brett Buerhaus** — https://buer.haus/ — chained bugs, real program writeups
-- **Shubham Shah** — https://mhmdiaa.blogspot.com/ — recon-heavy, automation-driven findings
-- **Assetnote Research** — https://www.assetnote.io/resources/research — enterprise attack surface research
-- **PortSwigger Research Blog** — https://portswigger.net/research — where request smuggling, cache poisoning etc. originate
-
-> Tip: don't just read — for every writeup, ask yourself "would I have found this?" and "how do I add this to my checklist?"
 
 ## Tools by Workflow
 
