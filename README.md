@@ -13,7 +13,7 @@
 2. [Beginner Roadmap](#beginner-roadmap)
 3. [Best Free Courses & Labs](#best-free-courses--labs)
 4. [Paid Courses Worth Considering](#paid-courses-worth-considering)
-5. [Books](#books) 
+5. [Books](#books)
 6. [YouTube Channels & Playlists](#youtube-channels--playlists)
 7. [Live / Real Bug Bounty Reports](#live--real-bug-bounty-reports)
 8. [GitHub Repositories](#github-repositories)
